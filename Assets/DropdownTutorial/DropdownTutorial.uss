@@ -1,0 +1,158 @@
+#settings {
+    border-radius: 8px;
+    padding: 16px;
+    margin: 160px 20px 20px 20px;
+    width: 400px;
+    height: 340px;
+    align-self: center;
+    background-image: url("../Content/Textures/comic-bg.png");
+}
+
+.unity-text-field,
+.unity-base-popup-field,
+.unity-enum-field {
+    background-color: rgb(255, 253, 231);
+    border-width: 3px;
+    border-radius: 4px;  
+    border-color: rgb(26, 26, 26);
+    font-size: 18px;
+    color: rgb(26, 26, 26);
+    -unity-font-style: bold;
+    -unity-font-definition: url("../Content/Fonts/Bangers/Bangers-Regular.ttf");
+    padding: 4px 8px;
+}
+
+.unity-text-field__label,
+.unity-base-popup-field__label,
+.unity-enum-field__label {
+    min-width: 100px;
+    -unity-text-align: middle-left;
+    margin: 2px;
+}
+
+.unity-text-field__input,
+.unity-enum-field__input,
+.unity-base-popup-field__input{
+    background-color: rgb(240, 240, 240);
+    margin: 0;
+}
+
+.unity-base-popup-field__arrow,
+.unity-enum-field__arrow {
+    background-image: url("../Content/Icons/arrow-down.svg");
+}
+
+.unity-base-popup-field:active:enabled .unity-base-popup-field__arrow,
+.unity-enum-field:active:enabled .unity-enum-field__arrow {
+    background-image: url("../Content/Icons/arrow-up.svg");
+}
+.unity-base-popup-field:hover:enabled .unity-base-popup-field__input,
+.unity-base-popup-field:active:enabled .unity-base-popup-field__input,
+.unity-enum-field:active:enabled .unity-enum-field__input,
+.unity-enum-field:hover:enabled .unity-enum-field__input {
+    background-color: rgb(255, 241, 147);    
+}
+
+/* avoid size change when no choice has been selected */
+.unity-base-popup-field__text,
+.unity-enum-field__text {
+    min-height: 19px;
+}
+
+
+/* Popup Styling */
+.unity-base-dropdown__container-outer {
+    margin-top: 8px;
+    border-width: 0;
+}
+
+.unity-base-dropdown__container-inner {
+    background-color: rgb(255, 253, 231);
+    border-width: 2px; 
+    border-radius: 4px;
+    border-color: rgb(26, 26, 26);
+}
+
+.unity-base-dropdown__item {
+    font-size: 18px;
+    color: rgb(26, 26, 26);
+    -unity-font-style: bold;
+    -unity-font-definition: url("../Content/Fonts/Bangers/Bangers-Regular.ttf");
+}
+
+.unity-base-dropdown__item:hover:enabled {
+    background-color: rgb(40, 127, 227);
+}
+
+.unity-base-dropdown__checkmark {
+    background-image: url("../Content/Icons/starburst.svg");
+    -unity-background-image-tint-color: rgb(40, 127, 227);
+}
+
+.unity-base-dropdown__item:checked {
+    color: rgb(40, 127, 227);
+}
+
+/* Scrollbars */
+
+.unity-scroller {
+    border-width: 2px;
+    border-color: rgb(26, 26, 26);
+    border-radius: 4px;
+}
+
+.unity-scroller--vertical {
+    width: 28px;
+    translate: -2px 0;
+}
+
+.unity-scroller--horizontal {
+    height: 28px;
+}
+
+.unity-base-slider .unity-base-slider__dragger {
+    background-color: rgb(40, 127, 227);
+    border-width: 2px;
+    border-color: rgb(26, 26, 26);
+    border-radius: 4px;
+}
+
+.unity-base-slider:hover:enabled .unity-base-slider__dragger,
+.unity-base-slider .unity-base-slider__dragger:hover:enabled {
+    background-color: rgb(0, 114, 255);
+    border-color: rgb(26, 26, 26);
+}
+
+.unity-base-slider .unity-base-slider__tracker,
+.unity-base-slider .unity-base-slider__tracker:hover:enabled {
+    background-color: rgb(255, 253, 231);
+    border-color: rgb(26, 26, 26);
+    border-width: 0;
+}
+
+.unity-scroller .unity-repeat-button {
+    background-color: transparent;
+    border-width: 0;
+    width: 12px;
+    height: 12px;
+    margin: 4px;
+    align-self: center;
+    -unity-background-image-tint-color: rgb(26, 26, 26);
+}
+
+.unity-scroller > .unity-repeat-button:hover:enabled {
+    background-color: transparent;
+}
+
+.unity-scroller--vertical .unity-scroller__low-button {
+    background-image: url("../Content/Icons/arrow-up.svg");
+}
+.unity-scroller--vertical .unity-scroller__high-button {
+    background-image: url("../Content/Icons/arrow-down.svg");
+}
+.unity-scroller--horizontal .unity-scroller__low-button {
+    background-image: url("../Content/Icons/arrow-left.svg");
+}
+.unity-scroller--horizontal .unity-scroller__high-button {
+    background-image: url("../Content/Icons/arrow-right.svg");
+}

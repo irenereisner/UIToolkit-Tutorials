@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/DropdownTutorial/DropdownTutorial.uss?fileID=7433441132597879392&amp;guid=a721e335000fc4b08b006e3a5171a8de&amp;type=3#DropdownTutorial"/>
+    <ui:VisualElement name="settings">
+        <ui:TextField label="Name" placeholder-text="Enter your name" name="settings__name" class="unity-base-field__aligned"/>
+        <ui:DropdownField label="Language" choices="English,Español,中国人,Deutsch,Français" index="0" name="settings__language" class="unity-base-field__aligned"/>
+        <ui:EnumField type="Reko.DropdownTutorial+Difficulty, Assembly-CSharp" label="Difficulty" value="Normal" name="settings__difficulty" class="unity-base-field__aligned"/>
+    </ui:VisualElement>
+</ui:UXML>
